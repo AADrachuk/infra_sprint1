@@ -1,8 +1,11 @@
 import os
-from dotenv import load_dotenv
 from pathlib import Path
 
-load_dotenv()
+try:
+	from dotenv import load_dotenv
+	load_dotenv()
+except ImportError:
+	pass
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
