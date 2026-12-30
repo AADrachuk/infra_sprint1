@@ -1,0 +1,5 @@
+IP: 62.84.124.253;
+name_taski: https://mytesthost1.hopto.org;
+name_kittygram: https://mytesthost2.hopto.org;
+login: ubuntu;
+password: cnhjbntkmcndj;
